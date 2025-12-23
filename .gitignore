@@ -1,5 +1,6 @@
 Meta
 # History files
+old_code/*
 .Rhistory
 .Rapp.history
 
