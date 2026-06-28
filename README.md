@@ -29,5 +29,5 @@ The two main scripts are `sim_main.R` and `sim_init.R`.
  
 `estimators/` has additional scripts that are helpful, but not presented in the results:
 
-- `estimators/fit_oracle.R` uses the `irtm_()` wrapper with M-matrices coded from the ground truth simulations. It is primarily intended as a benchmark for designs with misspecified M-matrix coding.
-- `estimators/fit_benchmark.R` and `estimators/fit_benchmarkLearnSigma.R` avoid the `irtm_()` wrapper and instead call the `M_constrained_irt_continuous()` function that has fewer checks on structure. These models take advantage of the wrapper's ability to fix true thetas for certain observed rows.
+- `estimators/fit_oracle.R` uses the `irtm_()` wrapper with M-matrices coded from the ground truth simulations. Intended as a benchmark for designs with misspecified M-matrix coding.
+- `estimators/fit_benchmark.R` and `estimators/fit_benchmarkLearnSigma.R` avoids the `irtm_()` wrapper and instead call the `M_constrained_irt_continuous()` function that has fewer checks on structure. These models take advantage of the wrapper's ability to fix true thetas for certain observed rows.
